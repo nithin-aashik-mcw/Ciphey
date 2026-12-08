@@ -48,6 +48,12 @@ jobs:
             artifact_name: ciphey.exe
             asset_name: ciphey-windows-x86_64.zip
             archive: zip
+          # Windows on Arm, built natively
+          - os: windows-11-arm
+            target: aarch64-pc-windows-msvc
+            artifact_name: ciphey.exe
+            asset_name: ciphey-windows-aarch64.zip
+            archive: zip
 
     steps:
       - name: Checkout release tag
